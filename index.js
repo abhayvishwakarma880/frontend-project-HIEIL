@@ -42,7 +42,6 @@ let index = 0;
       });
     });
 
-    // Auto Slide every 3s
     setInterval(nextSlide, 3000);
 
     showSlide(index);

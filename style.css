@@ -990,7 +990,6 @@ nav .mobile .close button {
   position: relative;
   width: 100%;
   height: 350px;
-  /* full screen height, chahe to 500px kar sakte ho */
   overflow: hidden;
 }
 
